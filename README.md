@@ -11,6 +11,21 @@ IntelliSort AI is an AI-powered smart file organizer that automatically scans, c
 [![automation](https://img.shields.io/badge/automation-Script-red)](https://github.com/topics/automation)
 
 ---
+Overview:
+
+Before Running The Program:
+
+<img width="705" height="362" alt="image" src="https://github.com/user-attachments/assets/6d68c221-2471-43a2-b961-83e61fb993d5" />
+
+After Running The Program:
+
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/4975d392-216e-41c7-a011-d639f25729b2" />
+
+
+<img width="708" height="136" alt="image" src="https://github.com/user-attachments/assets/9ed18501-1e67-41d0-a938-f673948eb347" />
+
+EACH OF THE FILES HAVE BEEN SORTED BASED ON THEIR TYPE! in their respective folders.
+
 
 # Features
 
