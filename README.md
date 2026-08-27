@@ -1,6 +1,14 @@
-# IntelliSort AI 🧠📂
+# IntelliSort AI
 
 IntelliSort AI is an AI-powered smart file organizer that automatically scans, classifies, and organizes files into folders using Machine Learning and Python automation.
+
+[![machine-learning](https://img.shields.io/badge/machine--learning-ML-blue)](https://github.com/topics/machine-learning)
+[![python](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/topics/python)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F8993D?style=flat&logo=scikit-learn&logoColor=white)](https://github.com/topics/scikit-learn)
+[![file-organization](https://img.shields.io/badge/file--organization-Automation-orange)](https://github.com/topics/file-organization)
+[![artificial-intelligence](https://img.shields.io/badge/artificial--intelligence-AI-green)](https://github.com/topics/artificial-intelligence)
+[![text-classification](https://img.shields.io/badge/text--classification-NLP-purple)](https://github.com/topics/text-classification)
+[![automation](https://img.shields.io/badge/automation-Script-red)](https://github.com/topics/automation)
 
 ---
 
